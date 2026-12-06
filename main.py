@@ -17,6 +17,7 @@ def main():
         fh.flush()
         os.fsync(fh.fileno())
     os.replace(staging, path)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
